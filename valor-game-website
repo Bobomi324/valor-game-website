@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Valor Games - Play and Win Big</title>
+  <style>
+    /* ===== Reset & base ===== */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Arial', sans-serif; background: #0a0a0a; color: #fff; line-height: 1.6; }
+
+    /* ===== Header ===== */
+    header {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 15px 30px; background: #1c1c1c; position: sticky; top: 0; z-index: 1000;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.7);
+    }
+    .logo { font-size: 1.8em; font-weight: bold; color: #f39c12; }
+    nav ul { display: flex; list-style: none; gap: 20px; }
+    nav ul li a {
+      text-decoration: none; color: #fff; transition: color 0.3s, transform 0.2s;
+    }
+    nav ul li a:hover { color: #f39c12; transform: scale(1.1); }
+    .cta-btn {
+      background: #f39c12; border: none; padding: 10px 25px; cursor: pointer;
+      color: #000; font-weight: bold; border-radius: 5px; transition: all 0.3s;
+    }
+    .cta-btn:hover { background: #e67e22; transform: scale(1.05); }
+
+    /* ===== Hero Section ===== */
+    .hero {
+      text-align: center; padding: 120px 20px;
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                  url('https://via.placeholder.com/1200x400?text=Hero+Image') no-repeat center/cover;
+    }
+    .hero h1 { font-size: 3em; margin-bottom: 15px; text-shadow: 2px 2px 8px #000; }
+    .hero p { font-size: 1.2em; margin-bottom: 25px; }
+
+    /* ===== Sections ===== */
+    section { padding: 60px 20px; text-align: center; }
+    section h2 { font-size: 2.2em; margin-bottom: 20px; color: #f39c12; text-shadow: 1px 1px 4px #000; }
+
+    /* ===== Game Grid ===== */
+    .game-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-top: 30px; }
+    .game-card {
+      background: linear-gradient(145deg, #1c1c1c, #111); border-radius: 10px;
+      overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.6); transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .game-card:hover { transform: translateY(-5px); box-shadow: 0 8px 20px rgba(243,156,18,0.7); }
+    .game-card img { width: 100%; display: block; }
+    .play-btn {
+      width: 100%; padding: 12px 0; border: none; background: #f39c12;
+      font-weight: bold; cursor: pointer; transition: background 0.3s, transform 0.2s;
+    }
+    .play-btn:hover { background: #e67e22; transform: scale(1.05); }
+
+    /* ===== Bonuses ===== */
+    .bonuses p { font-size: 1.1em; max-width: 700px; margin: 0 auto; color: #fff8dc; }
+
+    /* ===== Deposit ===== */
+    .payment-options { display: flex; flex-wrap: wrap; justify-content: center; gap: 15px; margin-top: 20px; }
+    .payment-btn {
+      background: #1c1c1c; color: #f39c12; border: 2px solid #f39c12;
+      padding: 10px 25px; border-radius: 5px; cursor: pointer; font-weight: bold; transition: all 0.3s;
+    }
+    .payment-btn:hover { background: #f39c12; color: #000; transform: scale(1.05); }
+
+    /* ===== Contact ===== */
+    .contact a { color: #f39c12; text-decoration: none; font-weight: bold; transition: color 0.3s; }
+    .contact a:hover { color: #e67e22; text-decoration: underline; }
+
+    /* ===== Footer ===== */
+    footer { background: #111; padding: 25px; font-size: 0.85em; line-height: 1.5em; text-align: center; color: #aaa; }
+    footer a { color: #f39c12; }
+    footer a:hover { color: #e67e22; }
+
+    /* ===== Responsive ===== */
+    @media (max-width: 768px) {
+      header { flex-direction: column; gap: 10px; }
+      nav ul { flex-direction: column; gap: 10px; }
+      .hero h1 { font-size: 2.2em; }
+      .hero p { font-size: 1em; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Valor Games</div>
+    <nav>
+      <ul>
+        <li><a href="#games">Games</a></li>
+        <li><a href="#bonuses">Bonuses</a></li>
+        <li><a href="#deposit">Deposit</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <button id="login-btn" class="cta-btn">Login</button>
+  </header>
+
+  <section class="hero">
+    <h1>Play and Win Big</h1>
+    <p>Experience next-level gaming and rewards.</p>
+    <button class="cta-btn">Play Now</button>
+  </section>
+
+  <section id="games" class="games">
+    <h2>Featured Games</h2>
+    <div class="game-grid">
+      <div class="game-card">
+        <img src="https://via.placeholder.com/300x180?text=Crash+Game" alt="Crash Game" />
+        <button class="play-btn">Play</button>
+      </div>
+      <div class="game-card">
+        <img src="https://via.placeholder.com/300x180?text=Roulette" alt="Roulette" />
+        <button class="play-btn">Play</button>
+      </div>
+      <div class="game-card">
+        <img src="https://via.placeholder.com/300x180?text=Slots" alt="Slots" />
+        <button class="play-btn">Play</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="bonuses" class="bonuses">
+    <h2>Bonuses & Promotions</h2>
+    <p>Enjoy daily bonuses, welcome rewards, and loyalty prizes as you play.</p>
+  </section>
+
+  <section id="deposit" class="deposit">
+    <h2>Deposit & Withdraw</h2>
+    <div class="payment-options">
+      <button class="payment-btn" data-method="Tron">Tron (TRX)</button>
+      <button class="payment-btn" data-method="Bank">Bank Transfer</button>
+      <button class="payment-btn" data-method="Bitcoin">Bitcoin (BTC)</button>
+      <button class="payment-btn" data-method="USDTTRC20">USDT (TRC20)</button>
+      <button class="payment-btn" data-method="USDTBEP20">USDT (BEP20)</button>
+      <button class="payment-btn" data-method="Ethereum">Ethereum (ETH)</button>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact & Support</h2>
+    <p>Email: <a href="mailto:support@valorgames.world">support@valorgames.world</a></p>
+  </section>
+
+  <footer>
+    <p>Operated by Phoenix Space, 11 Hope Road, Mountain View, Johannesburg, Gauteng, 2192, South Africa.</p>
+    <p>All payment processing and operational activities are carried out in accordance with South African regulations.</p>
+    <p>© 2024 - 2025 Valor Games. All Rights Reserved.</p>
+  </footer>
+
+  <script>
+    // Smooth scroll for nav links
+    document.querySelectorAll('nav ul li a').forEach(link => {
+      link.addEventListener('click', e => {
+        e.preventDefault();
+        document.querySelector(link.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+
+    // Play button interaction
+    document.querySelectorAll('.play-btn').forEach(btn => {
+      btn.addEventListener('click', () => alert('Launching game...'));
+    });
+
+    // Payment button interaction
+    document.querySelectorAll('.payment-btn').forEach(btn => {
+      btn.addEventListener('click', () => alert('Selected payment: ' + btn.dataset.method));
+    });
+  </script>
+</body>
+</html>
